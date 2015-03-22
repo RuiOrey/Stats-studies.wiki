@@ -74,5 +74,15 @@ Var[X] = np(1-p)
 **Função de distribuição**
 |arranjar gráfico|
 
+
+### Poisson
+A distribuição de Poisson é relacionada com a distribuição exponencial.
+
+
+#Distribuições de probabilidades univariadas e continuas
+
+###Exponencial 
+
+
  
 
