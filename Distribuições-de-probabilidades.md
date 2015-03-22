@@ -11,7 +11,7 @@ Uma variável aleatoria que assume o valor de 1 em caso de sucesso e 0 em caso d
 **Definição**
 As variaveis aleatórias de Bernoulli caracterizam-se da seguinte forma:
 
-Sendo X uma variável aleatória discreta, e o seu suporte (todos os pontos que tem probabiliade positiva de ocorrer) ser Rx={0,1}. 
+Sendo X uma variável aleatória discreta, e o seu suporte (todos os pontos que tem probabiliade positiva de ocorrer) ser Rx = {0,1}. 
 
 Sendo também p ∈ (0,1), diz-se que X tem uma distribuição de Bernoulli com parametero p se a sua função de probabiliade é 
 
@@ -82,7 +82,42 @@ A distribuição de Poisson é relacionada com a distribuição exponencial.
 #Distribuições de probabilidades univariadas e continuas
 
 ###Exponencial 
+Quanto tempo vai passar antes de acontecer um terramoto numa dada região? Quanto tempo é necessário esperar até que um cliente entre na loja? Quanto tempo demora um call center a receber uma chamada?
 
+Este tipo de questões normalmente são respondidas em termos probabilisticos usando uma distribuição exponencial.
+
+O tempo **X** que necessitamos de esperar até que um evento ocorra tem distribuição exponencial se a probabilidade que ele ocorra num determinado intervalo é propocional ao cumprimento desse intervalo.
+Mais especificamente, X tem uma distribuição exponencial se a probabilidade condicionada,
+
+P(t < X ≤ t + Δt | x > t) 
+
+for aproximadamente proporcional ao cumprimento Δt do intervalo de tempo enquadrado entre t e t+Δt, para qualquer t.
+Esta propriedade é muitas vezes verificada em fenomenos reais e por isso, muito usada para modelar tempos de espera.
+
+Além disso, esta medida também se relaciona com a distribuição de Poisson. Quando o evento pode ocorrer mais de uma vez e o tempo decorrido entre as duas ocorrencias sucessivas é exponencialmente distribuido e independente de ocorrencias passadas, o numero de ocorrencias do envento dentro de um dado intervalo tem distribuição de Poisson.
+
+**Definição**
+A distribuição exponencial é caracterizada da seguinte forma:
+
+Sendo X uma variavel aleatoria continua e univariada, sendo o seu suporte o conjunto de numero reais
+
+Rx= [0,∞)
+
+Sendo λ ∈ ℝ_+_+. Diz-se que X tem uma distribuição exponencial com parametro λ se a sua função densidade probabilidade for:
+
+      
+fX(x)= λ.e^(-λx) se x ∈ Rx, 0 caso contrario
+![](http://images2.statlect.com/exponential_density_plot_1.png)
+
+**Valor esperado**
+
+E[X] = 1/λ
+
+**Variancia**
+
+Var[X] = 1/λ²
+
+**Propriedade sem memória da distribuição exponencial**
 
  
 
