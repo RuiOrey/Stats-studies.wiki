@@ -50,8 +50,8 @@ Rx={0,1,..,n}
 
 Diz-se que X tem uma distribuição binomial com parâmetros n e p se a sua funçao de distribuição é:
 
-![](http://www.statlect.com/s.gif)
+![](http://upload.wikimedia.org/math/1/d/5/1d53e4a0d17e17adfeb7f53ecca9df5d.png)
 
-onde![](http://www.statlect.com/s.gif) é um coeficiente binomial.
+onde![](http://upload.wikimedia.org/math/c/2/d/c2d02458d8c35f11e465c639ba62f081.png) é um coeficiente binomial.
  
 
