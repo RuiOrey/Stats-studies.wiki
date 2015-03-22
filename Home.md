@@ -5,3 +5,6 @@ Ok, go!
 
 ##Topics
 [Fundamentos de probabilidades](https://github.com/RuiOrey/Stats-studies/wiki/Fundamentos-de-probabilidades)
+
+[Distribuições de probabilidades](https://github.com/RuiOrey/Stats-studies/wiki/Distribui%C3%A7%C3%B5es-de-probabilidades)
+
