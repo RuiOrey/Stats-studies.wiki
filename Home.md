@@ -4,4 +4,4 @@ Most of the text here is summaries from several fonts.
 Ok, go!
 
 ##Topics
-[Fundamentos de probabilidades - Probabilidades e eventos](https://github.com/RuiOrey/Stats-studies/wiki/Fundamentos-de-probabilidades)
+[Fundamentos de probabilidades](https://github.com/RuiOrey/Stats-studies/wiki/Fundamentos-de-probabilidades)
