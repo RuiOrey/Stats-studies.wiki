@@ -53,5 +53,26 @@ Diz-se que X tem uma distribuição binomial com parâmetros n e p se a sua fun�
 ![](http://upload.wikimedia.org/math/1/d/5/1d53e4a0d17e17adfeb7f53ecca9df5d.png)
 
 onde![](http://upload.wikimedia.org/math/c/2/d/c2d02458d8c35f11e465c639ba62f081.png) é um coeficiente binomial.
+
+**Relação com a distribuição de Bernoulli**
+
+A distribuição binomial está relacionada com a distribuição de Bernoulli.
+As seguintes proposições mostram como.
+
+**Proposição**
+Se uma variável aleatória X tem uma distribuição binomial com parameteros n e p, com n=1,  então X é uma distribuição de Bernoulli com parameteros p.
+
+**Proposição**
+Se uma variavel aleatoria X tem uma distribuição binomial com parameteros n e p, então X é uma soma de n variaveis aleatorias de Bernoulli juntas e independentes com parametero p.
+
+**Valor esperado**
+E[X] = np
+
+**Variancia** 
+Var[X] = np(1-p)
+
+**Função de distribuição**
+<arranjar gráfico>
+
  
 
