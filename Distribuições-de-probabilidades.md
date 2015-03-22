@@ -72,7 +72,7 @@ E[X] = np
 Var[X] = np(1-p)
 
 **Função de distribuição**
-<arranjar gráfico>
+|arranjar gráfico|
 
  
 
