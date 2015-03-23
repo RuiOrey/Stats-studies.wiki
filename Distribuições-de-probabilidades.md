@@ -290,6 +290,18 @@ O autor denominou-se de Student porque na altura em que a publicou trabalhava na
 **Convergencia para distribuição normal** - uma distribuição t-Student com media μ, escala σ² e n graus de liberdade, converge em distribuição para uma distribuição normal com média μ, desvio padrão σ² quando n se torna largo e converge para o infinito.
 
 ### F
+Uma variavel aleatoria tem distribuição F se pode ser escrita como o ratio 
+
+![](http://upload.wikimedia.org/math/1/0/f/10f793e6763d5aa317126c29f88a2dd6.png)
+em que U1 e U2 são distribuições chi-quadradas independentes e d o seu grau de liberdade.
+
+**Definição** TODO
+
+**Valor esperado** E[X] = n2/(n2-2)
+
+**Variancia** A variancia de X está bem definida só para n2 > 4 e é igual a 
+
+Var[X] = (2N² . (n1 + n2 - 2)) / n1(n2-2)²(n2-4)
 
 
 
