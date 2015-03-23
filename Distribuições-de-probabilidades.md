@@ -77,6 +77,29 @@ Var[X] = np(1-p)
 
 ### Poisson
 A distribuição de Poisson é relacionada com a distribuição exponencial.
+Suponha-se que um dado evento pode ocorrer varias vezes num determinado intervalo de tempo. Quando o total de ocorrencias do evento é desconhecido, podemos pensar nele como uma variavel aleatoria. Esta variavel aleatoria tem distribuição de Poisson se e só se a o tempo que ocorreu entre um evento e o outro tiver distribuição exponencial e é independente de ocorrencias anteriores.
+
+Um exemplo classico de distribuição de Poisson é um call center. Se o tempo entre duas chamadas sucessivas tiver uma distribuição exponencial e se for independente do tempo de chegada de chamadas anteriores, então o numero total de chamdas recebidas numa hora tem distribuição de Poisson.
+
+![](http://images1.statlect.com/poisson_distribution.png)
+No gráfico acima, quer-se mostrar isso. O numero de chamadas recebidas é mostrado como uma função do tempo. O gráfico dá um salto cada vez que uma chamada chega.
+
+O tempo entre duas chamadas é igual ao cumprimento de cada segmento horizontal e tem distribuição exponencial.
+O numero de chamdas recebidas em 60 minutos é igual ao cumprimento do segmento ilustrado na figura com as chavetas verticais e tem distribuição de Poisson.
+
+**Definição**
+Tendo o parametero λ (unidade inversa ao tempo), sendo N(t) o numero de eventos que ocorrem até uma data t.
+
+![](http://upload.wikimedia.org/math/e/7/3/e7381820470df4313c45588358ee6ffd.png)
+Ou seja, o numero de eventos que ocorrem até uma data t é um processo de Poisson com parametero λt.
+
+
+**Valor esperado**
+E[X]=λ
+
+**Variancia**
+Var[X]=λ
+
 
 
 #Distribuições de probabilidades univariadas e continuas
