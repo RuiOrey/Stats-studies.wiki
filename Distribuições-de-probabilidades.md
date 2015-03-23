@@ -197,6 +197,7 @@ onde Z é uma variavel aleatória com uma distribuição normal estandardizada.
 Uma variavel aleatoria X tem distribuição Chi-quadrado se for uma soma de quadrados de variaveis aleatorias com distribuição normal
 
 X= Y1² + Y2² + ... + YN²
+
 Onde Y1,Y2...YN são variaveis aleatórias com distribuições normais. A importancia desta distribuição vem do facto que este tipo de somas ocorre em estatistica, especialmente na estimação de variancia e testes de hipoteses.
 
 **Definição**
@@ -221,6 +222,74 @@ O gráfico acima mostra a variação de n de 1 para 2. Constata-se que aumentand
 **Algumas regras:**
 * A soma dos quadrados de duas distribuições normais estandardizada é uma variavel aleatoria chi-quadrada
 * O quadrado de uma variavel aleatoria normal é uma variavel aleatoria chi-quadrada
+
+### Gamma
+A ditribuição gama pode ser vista como uma generalização da distribuição chi-quadrado. Se uma variavél aleatória Z tem uma distribuição chiquadrada com n graus de liberdade e h é uma constante positiva, então a variável aleatória X é definida como:
+
+X = h/n * Z
+
+isto define uma distribuição Gamma com parametros n (graus de liberdade) e h (constante).
+
+**Definição** 
+TODO
+
+**Valor esperado** E[X] = h
+**Variancia** Var[X] = 2 h²/n
+
+**Regras**
+* A distribuição Gamma é uma distribuição chi-quadrada escalada - se n = h, temos uma distribuição chi-quadrada
+* A uma variavel aleatoria de distribuição Gamma é uma soma de variáveis aleatorias normais ao quadrado 
+* Uma variavel aleatoria Gamma vezes uma constante positiva é uma variavél Gamma aleatória 
+
+### t-Student
+Uma distribuição t é uma distribuição que deriva da estimação da média de uma distribuição normal com tamanho amostral pequeno e o desvio padrão é desconhecido. 
+
+O unico parametero desta distribuição é os graus de liberdade.
+
+Enquanto uma distribuição normal descreve toda a população, uma distribuição Gamma descreve uma amostra. Para cada tamanho diferente de população, o t-Student é diferente. 
+
+Quando maior a amostra, mais a distribuição t-Student se aproxima de uma distribuição normal.
+
+É muito usado para descobrir a significancia estatistica da diferenca de duas médias amostrais, com o teste t-Student, construir intervalos de confiança para a diferença entre duas medias da populaçao e em analise de regressão.
+
+Pode ser escrita como o ratio
+
+![](http://upload.wikimedia.org/math/0/0/7/0075ec2e82434f14bd3e2d10c991bc8e.png)
+
+sendo Z uma distribuição normal e V uma distribuição chi-quadrada com v graus de liberdade (distribuição Gamma).
+
+Também existe a distribuição t não standard.
+
+#### t-Student estandardizada
+Esta distribuição é um caso particular da distribuição t-Student. Explicando o caso particular, depois será mais facil partir para um caso mais genérico.
+**Definição**
+Sendo B uma distribuição Beta e n os graus de liberdade, a distribuição t-Student tem função densidade de probabilidade 
+
+![](http://upload.wikimedia.org/math/0/9/5/095390f399513d43076b4fde8d64abd4.png)
+
+Normalmente o numero de graus de liberdade é inteiro mas pode ser real.
+
+**Relação com a distribuição Gamma**
+Uma variavel aleatoria t-Student pode ser escrita como uma variavel aleatoria normal cuja variancia é reciproca de uma variavel aleatoria Gamma (1/Var(XGamma)).
+
+**Valor esperado** E[X]=μ
+
+**Variancia** É considerada bem definida para n>2 e é igual a Var[X] = n/(n-2) . σ²
+ 
+
+#### t-Student genérica
+
+**Definiçao** TODO
+
+**Valor esperado** E[X]=0
+
+**Variancia** É considerada bem definida para n>2 e é igual a Var[X] = n/(n-2)
+
+O autor denominou-se de Student porque na altura em que a publicou trabalhava na cervejaria Guiness, que o impedia de publicar. 
+
+**Convergencia para distribuição normal** - uma distribuição t-Student com media μ, escala σ² e n graus de liberdade, converge em distribuição para uma distribuição normal com média μ, desvio padrão σ² quando n se torna largo e converge para o infinito.
+
+### F
 
 
 
