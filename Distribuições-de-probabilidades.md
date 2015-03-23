@@ -156,9 +156,40 @@ A densidade torna-se muito pequena longe da media e muito grande próxima da mes
 
 Ir-se-á analisar o caso de média 1 e variancia 0, e depois casos de media e variancia genéricos.
 
-####A distribuição normal standardizada
+####A distribuição normal estandardizada
 **Definição**
+Deixando X ser uma variavel aleatoria continua. O seu suporte (valores possiveis) é o conjunto dos numeros reais.
 
+Diz-se que X tem uma distribuição normal estandardizada se a sua função de densidade de probabilidade for
+![](http://www.portalaction.com.br/files/tex/4b6575b00ac1bbd8778b67be6b1417d784161023.png)
+TODO: corrigir para formula normal standard
+**Valor esperado** E[X]=0
+
+**Variância** Var[X]=1
+
+
+####A distribuição normal em geral
+**Definiçaão**
+Deixando X ser uma variavel aleatoria continua. O seu suporte (valores possiveis) é o conjunto dos numeros reais.
+
+Diz-se que X tem uma distribuição normal  com media μ e variancia σ² se a sua função densidade de probabilidade for 
+
+![](http://www.portalaction.com.br/files/tex/4b6575b00ac1bbd8778b67be6b1417d784161023.png)
+
+**Relação entre desvio padrão geral e estandardizado
+
+A proposição seguinte dá a ligação entre o desvio padrão standard e geral:
+
+Se X tem uma distribuição normal com média μ e variancia σ², então:
+ X =  μ + σZ
+
+onde Z é uma variavel aleatória com uma distribuição normal estandardizada.
+
+
+
+**Valor esperado** E[X] = μ
+
+**Variancia** Var[X] = σ²
 
 
 
