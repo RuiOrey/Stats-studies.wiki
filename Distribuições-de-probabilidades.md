@@ -192,6 +192,38 @@ onde Z é uma variavel aleatória com uma distribuição normal estandardizada.
 **Variancia** Var[X] = σ²
 
 
+### Distribuição Chi-quadrado
+
+Uma variavel aleatoria X tem distribuição Chi-quadrado se for uma soma de quadrados de variaveis aleatorias com distribuição normal
+
+X= Y1² + Y2² + ... + YN²
+Onde Y1,Y2...YN são variaveis aleatórias com distribuições normais. A importancia desta distribuição vem do facto que este tipo de somas ocorre em estatistica, especialmente na estimação de variancia e testes de hipoteses.
+
+**Definição**
+
+Sendo X uma variavél aleatoria discreta continua, dizemos que X tem distribuição Chi-quadrado com n graus de liberdade , sendo n um numero natural, se a sua função de densidade de probabilidade é dada por:
+
+![](http://upload.wikimedia.org/math/8/a/2/8a243672e2b162f12d9a9dc7e63033e5.png)
+
+onde Γ(k/2) é a função Gama (extensão da função factorial com o seu argumento reduzido 1. É equivalente a (n-1)! em termos genéricos).
+
+Usa-se a notação seguinte para indicar que uma variavél aleatória tem distribuição Chi-quadrado:
+
+![](http://upload.wikimedia.org/math/7/3/a/73a5242bd2d1cbb68682fb4227d45d13.png)
+
+**Valor esperado** E[X] = n
+
+**Variancia** Var[X] = 2n
+
+![](http://images2.statlect.com/chi_square_density_plot_1.png)
+O gráfico acima mostra a variação de n de 1 para 2. Constata-se que aumentando os graus de liberdade, aumenta-se a densidade de probabilidade de valores mais altos. A média também se desloca.
+
+**Algumas regras:**
+* A soma dos quadrados de duas distribuições normais estandardizada é uma variavel aleatoria chi-quadrada
+* O quadrado de uma variavel aleatoria normal é uma variavel aleatoria chi-quadrada
+
+
+
 
 
 
