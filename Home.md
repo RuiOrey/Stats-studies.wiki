@@ -8,3 +8,5 @@ Ok, go!
 
 [Distribuições de probabilidades](https://github.com/RuiOrey/Stats-studies/wiki/Distribui%C3%A7%C3%B5es-de-probabilidades)
 
+[Estimação de parâmetros](https://github.com/RuiOrey/Stats-studies/wiki/Estima%C3%A7%C3%A3o-de-par%C3%A2metros)
+
