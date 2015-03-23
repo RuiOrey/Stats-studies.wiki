@@ -142,5 +142,28 @@ Var[X] = 1/λ²
 
 **Propriedade sem memória da distribuição exponencial**
 
+
+###Distribuição Normal
+A distribuição normal, ou distribuição de Gauss, é das distribuições mais comuns em teoria de probabilidades e estatistica, devido ao papel que desempenha no **Teorema do Limite Central** e pelo facto que muitos fenomenos do mundo real se representam por uma distribuição normal (ex: erros em medições cientificas).
+
+Chama-se de Gauss(matematico alemão que viveu entre 1777 e 1855) e que deu contribuições importantes para esta distribuição.
+
+Também se refere a ela como a distribuição com forma de sino, porque o gráfico da sua função densidade aparenta um sino.
+![](http://images1.statlect.com/normal_distribution.png)
+Como se pode ver na figura acima, a densidade é simetrica à volta da média. Em consequencia disso, desvios da média, tendo a mesma magnitude mas sinais diferentes, tem a mesma probabilidade.
+
+A densidade torna-se muito pequena longe da media e muito grande próxima da mesma. Isto significa que, quanto mais longe um valor estiver do centro da distribuição, menor é a sua probabilidade de observação.
+
+Ir-se-á analisar o caso de média 1 e variancia 0, e depois casos de media e variancia genéricos.
+
+####A distribuição normal standardizada
+**Definição**
+
+
+
+
+
+
+
  
 
